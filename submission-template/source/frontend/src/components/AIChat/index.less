@@ -1,0 +1,61 @@
+.aiChat {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  .messageList {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    background: #FAFAFA;
+    border-radius: 8px;
+    margin-bottom: 12px;
+  }
+
+  .messageItem {
+    margin-bottom: 12px;
+    display: flex;
+    gap: 8px;
+
+    &.user {
+      flex-direction: row-reverse;
+    }
+
+    .messageContent {
+      max-width: 70%;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 14px;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      word-break: break-word;
+
+      code {
+        background: rgba(0, 0, 0, 0.06);
+        padding: 2px 4px;
+        border-radius: 3px;
+        font-size: 13px;
+      }
+    }
+
+    &.assistant .messageContent {
+      background: #FFFFFF;
+      border: 1px solid #E5E5E5;
+    }
+
+    &.user .messageContent {
+      background: #059669;
+      color: #FFFFFF;
+    }
+  }
+
+  .inputArea {
+    display: flex;
+    gap: 8px;
+  }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
